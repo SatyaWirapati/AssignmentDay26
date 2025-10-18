@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Services from "./components/Services";
 import Destinations from "./components/Destinations";
 import Footer from "./components/Footer";
+import ContohBranch from "./components/ContohBranch";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Hero />
       <Services />
       <Destinations />
+      <ContohBranch />
       <Footer />
     </div>
   );
